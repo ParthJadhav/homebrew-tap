@@ -1,25 +1,25 @@
 class Cmdq < Formula
   desc "A PTY-hosted command queue: type the next command while one is still running."
   homepage "https://github.com/ParthJadhav/cmdq"
-  version "0.4.0"
+  version "0.4.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ParthJadhav/cmdq/releases/download/v0.4.0/cmdq-aarch64-apple-darwin.tar.xz"
-      sha256 "b00f77fc1d9948161b8452d5354f04df40c2657ff8b40ae8677d6e5d0288cebe"
+      url "https://github.com/ParthJadhav/cmdq/releases/download/v0.4.1/cmdq-aarch64-apple-darwin.tar.xz"
+      sha256 "34a4959886425f2d2573bffd2b452253278a59f012cb63f4141a0613f82c5f84"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ParthJadhav/cmdq/releases/download/v0.4.0/cmdq-x86_64-apple-darwin.tar.xz"
-      sha256 "b249c684cd8b798934e4f84331ef1d01ae2d32de2d14c68c7a02058ed8f875ad"
+      url "https://github.com/ParthJadhav/cmdq/releases/download/v0.4.1/cmdq-x86_64-apple-darwin.tar.xz"
+      sha256 "5d3da5aa95f02e6dbb31abaa3fa54146f7df562663addf60570c5053a45daac5"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ParthJadhav/cmdq/releases/download/v0.4.0/cmdq-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "14ee8ff0349c54ff8a8869dfdd96ecad0b471cf2d87b2a5143bb8470a06b32af"
+      url "https://github.com/ParthJadhav/cmdq/releases/download/v0.4.1/cmdq-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "f35ee766257eec949d220a281b9f65f4ca9818a18e4f98c6040b570d8b3d3436"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ParthJadhav/cmdq/releases/download/v0.4.0/cmdq-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "8229d5736e6ba70b076dcb96ebf8fc81b17b673b05860ea18eec54e81816244a"
+      url "https://github.com/ParthJadhav/cmdq/releases/download/v0.4.1/cmdq-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "8205b0090a1905ff262a0387d2e802b4461df7ce519ae103729b4427c6a290c5"
     end
   end
   license "MIT"
