@@ -28,3 +28,4 @@ Formulae that support optional URL downloads may need extra tools. For example, 
 
 - [`cmdq`](https://github.com/ParthJadhav/cmdq) — type the next command while one is still running
 - [`vid-cli`](https://github.com/ParthJadhav/vid-cli) — create short reels from folders of images and videos
+- [`liveline-render`](https://github.com/ParthJadhav/liveline-swift) — render SwiftUI charts to MP4 on macOS 13 or later with Xcode 15 or later
